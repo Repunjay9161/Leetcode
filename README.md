@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/Repunjay9161/Leetcode/tree/main/0697-degree-of-an-array/) | Easy |
 | [0733-flood-fill](https://github.com/Repunjay9161/Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/Repunjay9161/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0821-shortest-distance-to-a-character](https://github.com/Repunjay9161/Leetcode/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0941-valid-mountain-array](https://github.com/Repunjay9161/Leetcode/tree/main/0941-valid-mountain-array/) | Easy |
 | [0994-rotting-oranges](https://github.com/Repunjay9161/Leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1002-find-common-characters](https://github.com/Repunjay9161/Leetcode/tree/main/1002-find-common-characters/) | Easy |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Repunjay9161/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Repunjay9161/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Repunjay9161/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0821-shortest-distance-to-a-character](https://github.com/Repunjay9161/Leetcode/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Repunjay9161/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Repunjay9161/Leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Repunjay9161/Leetcode/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Repunjay9161/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Repunjay9161/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Repunjay9161/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0821-shortest-distance-to-a-character](https://github.com/Repunjay9161/Leetcode/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [1002-find-common-characters](https://github.com/Repunjay9161/Leetcode/tree/main/1002-find-common-characters/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Repunjay9161/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Repunjay9161/Leetcode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
