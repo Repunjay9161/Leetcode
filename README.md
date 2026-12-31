@@ -565,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Repunjay9161/Leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Repunjay9161/Leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Repunjay9161/Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Repunjay9161/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
